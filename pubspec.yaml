@@ -1,0 +1,183 @@
+name: last_resources
+description: "LastResources — Orna Guild Material Forecast, Celestial Towers & Codex (Native Flutter)"
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  drift: ^2.26.1
+  drift_flutter: ^0.2.4
+  sqlite3_flutter_libs: ^0.5.32
+  shared_preferences: ^2.5.3
+  dio: ^5.8.0+1
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.1.0
+  flutter_local_notifications: ^19.1.0
+  timezone: ^0.10.1
+  home_widget: ^0.7.0+1
+  path_provider: ^2.1.5
+  share_plus: ^11.0.0
+  file_picker: ^10.1.2
+  window_manager: ^0.4.3
+  url_launcher: ^6.3.1
+  package_info_plus: ^8.3.0
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.26.1
+  build_runner: ^2.4.15
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts/Cinzel-Variable.ttf
+    - family: MerriweatherSans
+      fonts:
+        - asset: assets/fonts/MerriweatherSans-Variable.ttf
+
+  assets:
+    - assets/codex/acc/
+    - assets/codex/armor/
+    - assets/codex/augments/
+    - assets/codex/bosses/
+    - assets/codex/bosses/fomoria/
+    - assets/codex/classes/augur/
+    - assets/codex/classes/frost_mage/
+    - assets/codex/classes/gladiator/
+    - assets/codex/classes/legionnaire/
+    - assets/codex/classes/royal_guard/
+    - assets/codex/classes/runeblade/
+    - assets/codex/classes/scorcher/
+    - assets/codex/classes/storm_knight/
+    - assets/codex/classes/wanderer/
+    - assets/codex/classes/warlock/
+    - assets/codex/classes2/arcanic/
+    - assets/codex/classes2/archdruid/
+    - assets/codex/classes2/archmage/
+    - assets/codex/classes2/atlas_vanguard/
+    - assets/codex/classes2/attuner/
+    - assets/codex/classes2/bahamut/
+    - assets/codex/classes2/bahamut_auriga/
+    - assets/codex/classes2/bahamut_hydrus/
+    - assets/codex/classes2/beowulf/
+    - assets/codex/classes2/beowulf_auriga/
+    - assets/codex/classes2/beowulf_hydrus/
+    - assets/codex/classes2/cavalry/
+    - assets/codex/classes2/court_mage/
+    - assets/codex/classes2/deity/
+    - assets/codex/classes2/deity_ara/
+    - assets/codex/classes2/deity_ursa/
+    - assets/codex/classes2/dragoon/
+    - assets/codex/classes2/druid/
+    - assets/codex/classes2/footsoldier/
+    - assets/codex/classes2/freyr/
+    - assets/codex/classes2/gaia/
+    - assets/codex/classes2/gilgamesh/
+    - assets/codex/classes2/gilgamesh_hercules/
+    - assets/codex/classes2/gilgamesh_ursa/
+    - assets/codex/classes2/grand_attuner/
+    - assets/codex/classes2/grand_dragoon/
+    - assets/codex/classes2/grand_ifrit/
+    - assets/codex/classes2/grand_summoner/
+    - assets/codex/classes2/grand_summoner_auriga/
+    - assets/codex/classes2/grand_summoner_hydrus/
+    - assets/codex/classes2/great_leviathan/
+    - assets/codex/classes2/handler/
+    - assets/codex/classes2/heretic/
+    - assets/codex/classes2/heretic_ara/
+    - assets/codex/classes2/heretic_corvus/
+    - assets/codex/classes2/high_taranis/
+    - assets/codex/classes2/ifrit/
+    - assets/codex/classes2/lancer/
+    - assets/codex/classes2/leviathan/
+    - assets/codex/classes2/mage/
+    - assets/codex/classes2/majestic/
+    - assets/codex/classes2/majistrate/
+    - assets/codex/classes2/mystic/
+    - assets/codex/classes2/nekromancer/
+    - assets/codex/classes2/noble_gaia/
+    - assets/codex/classes2/nyx/
+    - assets/codex/classes2/nyx_corvus/
+    - assets/codex/classes2/nyx_hercules/
+    - assets/codex/classes2/omnimancer/
+    - assets/codex/classes2/omnimancer_antlia/
+    - assets/codex/classes2/omnimancer_ara/
+    - assets/codex/classes2/paladin/
+    - assets/codex/classes2/realmshifter/
+    - assets/codex/classes2/realmshifter_corvus/
+    - assets/codex/classes2/realmshifter_dorado/
+    - assets/codex/classes2/shadowmaker/
+    - assets/codex/classes2/shadowmancer/
+    - assets/codex/classes2/spellsword/
+    - assets/codex/classes2/spellweaver/
+    - assets/codex/classes2/spirit_tamer/
+    - assets/codex/classes2/squire/
+    - assets/codex/classes2/strider/
+    - assets/codex/classes2/summoner/
+    - assets/codex/classes2/summoner_auriga/
+    - assets/codex/classes2/summoner_hydrus/
+    - assets/codex/classes2/taranis/
+    - assets/codex/classes2/templar/
+    - assets/codex/classes2/thief/
+    - assets/codex/classes2/titanguard/
+    - assets/codex/classes2/titanguard_hercules/
+    - assets/codex/classes2/titanguard_ursa/
+    - assets/codex/classes2/warrior/
+    - assets/codex/classes2/wolf_tamer/
+    - assets/codex/effects/
+    - assets/codex/followers/
+    - assets/codex/icons/
+    - assets/codex/items/
+    - assets/codex/jewels/
+    - assets/codex/materials/
+    - assets/codex/monsters/
+    - assets/codex/monsters/terras/
+    - assets/codex/nfs/covyn/
+    - assets/codex/nfs/dangy/hightier/
+    - assets/codex/nfs/dangy/lowtier/
+    - assets/codex/nfs/flax44/hightier/
+    - assets/codex/nfs/havel/hightier/
+    - assets/codex/nfs/havel/lowtier/
+    - assets/codex/nfs/mmmpizza/
+    - assets/codex/nfs/mochi/
+    - assets/codex/nfs/ob/
+    - assets/codex/nfs/odie/hightier/
+    - assets/codex/nfs/odie/lowtier/
+    - assets/codex/nfs/purrly/hightier/
+    - assets/codex/nfs/purrly/lowtier/
+    - assets/codex/npcs/
+    - assets/codex/npcs/blades/
+    - assets/codex/packs/community/
+    - assets/codex/packs/jotunheim/
+    - assets/codex/packs/memories/
+    - assets/codex/packs/nfs/
+    - assets/codex/packs/nothrenraiders/
+    - assets/codex/packs/nothrenseers/
+    - assets/codex/packs/sumnergames/
+    - assets/codex/shops/
+    - assets/codex/spells/
+    - assets/codex/statuses/
+    - assets/codex/useables/
+    - assets/codex/wards/
+    - assets/codex/weapons/
+    - assets/data/
+    - assets/fonts/
+    - assets/guilds/
+    - assets/icon/
+    - assets/map/
+    - assets/map/proyects/hero_of_aethric/
+    - assets/map/proyects/hero_of_aethric/cities/
+    - assets/materials/
